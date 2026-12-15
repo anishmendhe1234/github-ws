@@ -1,0 +1,18 @@
+ 500  git --version
+  501  cd Downloads/
+  502  cd github ws
+  503  cd github_ws
+  504  ls -a
+  505  git status
+  506  git status
+  507  git add testing.py
+  508  git rm --cached testing.py
+  509  git status
+  510  git add testing.py
+  511  git commit -m "added testing file"
+  512  git status
+  513  ls
+  514  git status
+  515  git restore testing.py
+  516  ls
+  517  history
