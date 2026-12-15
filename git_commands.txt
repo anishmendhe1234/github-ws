@@ -16,3 +16,17 @@
   515  git restore testing.py
   516  ls
   517  history
+ 518  git status
+  519  git add git_commands.txt
+  520  ls
+  521  git status
+  522  git commit -m "added git commands"
+  523  git status
+  524  git remote add origin https://github.com/anishmendhe1234/github-ws.git
+  525  git remote -v
+  526  git remote -v
+  527   git remote set-url origin https://token@github.com/anishmendhe1234/github-ws.git
+  528  git remote -v
+  529  git push origin master
+  530  history
+
